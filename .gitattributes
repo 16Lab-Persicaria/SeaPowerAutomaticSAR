@@ -1,0 +1,4 @@
+# Portable PDBs include checksums of the exact source bytes.
+/src/*.cs text eol=lf
+/src/AutomaticSar.csproj text eol=lf
+/build.ps1 text eol=lf

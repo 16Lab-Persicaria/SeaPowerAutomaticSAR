@@ -1,0 +1,13 @@
+# Publish the source, build inputs and public build guide.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/build.ps1
+!/src/
+/src/*
+!/src/AutomaticSar.csproj
+!/src/*.cs
+/src/*.g.cs
+/src/*.generated.cs
+/src/*.AssemblyInfo.cs
